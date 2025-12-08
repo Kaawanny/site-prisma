@@ -1,1 +1,193 @@
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+
+}
+
+body{
+    background-image: url('./../img/ChatGPT\ Image\ 1\ de\ dez.\ de\ 2025\,\ 14_15_20.png');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+  background-color: #000419;
+        padding-top: 110px;
+
+}
+::-webkit-scrollbar {
+    width: 9px;
+  }
+  
+  /* Fundo da barra */
+  ::-webkit-scrollbar-track {
+    background: #e4e3e3;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #4e6b8b;
+    border-radius: 10px;
+    border-color: #000000;
+    border: 20px;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #245791;
+    transition: 0.3s;
+  }
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.2rem 5%;  
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+  background: linear-gradient(to right, #fff, #ffffff75, #ffffff75, #ffffff75, #ffffff75);
+  backdrop-filter: blur(30px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+
+   position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.logo img {
+  width: 160px;
+  height: 95px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-weight: 900;
+}
+
+nav ul li a:hover {
+  color: #00336a;
+}
+
+
+
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+    background: #f4f4f4;
+    padding: 25px;
+    border-radius: 10px;
+ filter: drop-shadow(0px 20px 45px rgba(0, 40, 153, 0.6)); 
+
+    opacity: 0;
+    transform: translateY(35px);
+    transition: all 1s ease-out;
+}
+
+
+
+.container.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.FormImagem {
+    width: 35%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+    color: #333333;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #0a417c;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: rgb(11, 83, 159);
+    color: #000000;
+    transition: 0.3s;
+}
+
+
+.footer {
+  background-color: #ffffff;
+  color: rgb(48, 48, 48);
+  padding: 3rem 6%;
+  margin-top: 8rem;
+
+}
+
+.footer img{
+  width: 40px;
+}
+
+.conteudoRodape {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.botaoRodape {
+  text-align: center;
+ 
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+.pismaRodape{
+    color: #2769af;
+}
+
+a:active {
+    color: #007bff;
+}
