@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+.navPrisma {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.2rem 5%;  
+  box-shadow: 0 6px 18px rgba(0,0,0,0.5);
+background: linear-gradient(to right, #fff, #ffffff75, #ffffff75, #ffffff75, #ffffff75);
+  backdrop-filter: blur(30px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+   position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.logo img {
+  width: 160px;
+  height: 95px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #2d2d2d;
+  font-weight: 900;
+}
+
+nav ul li a:hover {
+  color: #00336a;
+}
+
+.primeiraParte{
+      padding-top: 150px;
+}
+.apresentacaoProjeto {
+  width: 100%;
+  height: 550px;
+  margin-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 5%;
+}
+
+.texto {
+  color: #ffffffa8;
+  font-size: 1.2rem;
+  width: 80%;
+  transition: color 0.5s ease, transform 0.5s ease;
+  margin-bottom: 5%;
+  text-align: center;
+}
+
+.nome {
+ 
+  color: #FFF;
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.texto:hover {
+  color: #ffffff;
+  transform: translateY(-5px);
+}
+
+
+.imagemCard {
+  width: 200px;
+  height: 200px;
+  margin-left: 18%;
+  margin-top: 5px;
+}
+
+.card {
+  width: 300px;
+  height: 410px;
+  margin-bottom: 10px;
+  margin-left: 20%;
+  margin-top: 10%;
+
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 0px 10px 20px #585858a6;
+}
+
+
+.footer {
+  background-color: #ffffff;
+  color: rgb(48, 48, 48);
+  padding: 3rem 6%;
+  margin-top: 8rem;
+
+}
+
+.footer img{
+  width: 40px;
+}
+
+.conteudoRodape {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.botaoRodape {
+  text-align: center;
+ 
+  margin-top: 1rem;
+  padding-top: 1rem;
+}
+
+
+.tituloDois {
+  color: #ffffff;
+  font-size: 35px;
+  text-align: center;
+}
+
+.fundoProblema {
+  background-image: url('../imgProj/fundoBranco.jpeg');
+  width: 90%;
+  height: 450%;
+  margin-bottom: 100px;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 5%;
+  align-self: center;
+  margin-left:  6%;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #cccaca42;
+}
+
+.textoSolucao {
+  width: 600px;
+  position: absolute;
+  left: 55%;
+  color: #000;
+  font-size: 1.2rem;
+  margin-top: 12%;
+  margin-bottom: 8%;
+}
+
+
+.projetoEmAcao {
+  margin-left: 52%;
+  position: absolute;
+  color: #000222;
+   font-size: 3rem;
+   margin-bottom: 10%;
+
+}
+
+.imagemlogin {
+  width: 120px;
+  height: 240px;
+  margin-top: 20px;
+  margin-left: 5%;
+}
+
+.imagemLogoInicio {
+  width: 240px;
+  height: 370px;
+  margin-top: 20px;
+}
+
+.imagemTelaInicio {
+  width: 120px;
+  height: 240px;
+  margin-top: 20px;
+
+}
+
+.imagensCelular {
+  flex-direction: row;
+}
+
+.botao {
+ margin-top: 20%;
+  margin-left: 25%;
+
+}
+
+
+
+.scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.6s ease;
+}
+
+.scroll.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.scroll-text {
+  opacity: 0;
+  transform: translateX(-60px);
+  transition: 0.7s ease;
+}
+
+.scroll-text.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+.divOferece{
+  flex-direction: row;
+  align-self: center;
+  display: flex;
+ flex-wrap: wrap;
+  gap: 50px;
+}
+.topicos{
+  background-color: #FFF;
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px #cccaca42;
+   
+}
+.topicos:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+  box-shadow: 0px 10px 20px #585858a6;
+}
+.topicosTexto{
+  text-align: center;
+  font-size: 20px;
+
+}
+.topicoImagem{
+  width: 65%;
+  height: 70%;
+  margin-top: 5%;
+  margin-bottom:5% ;
+  margin-left: 20%;
+ 
+}
