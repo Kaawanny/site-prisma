@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parceiros</title>
+  <link rel="stylesheet" href="css/style.parceiros.css" />
+    <link rel="shortcut icon" href="./img/logoSemFundo.png" type="image/x-icon">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+
+
+
+
+<body>
+
+
+
+     <header class="navbar">
+    <div class="logo">
+      <img src="img/logoSemFundo.png" alt="Prisma Logo">
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="quemSomos.html"> Quem Somos</a></li>
+        <li><a href="nossosProjetos.html">Nossos Projetos</a></li>
+        <li><a href="parceiros.html">Parceiros</a></li>
+        <li><a href="faleConosco.html">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="secao1">
+    <div class="alinhamentoParceiros">
+      <div class="textos">
+        <div class="textoParcerias">
+          <p class="titulo">Nossos Parceiros</p>     
+          <br>
+          <p>Na Prisma, acreditamos que grandes resultados nascem da colaboração. Nossa rede de parceiros reflete nosso
+            compromisso com inovação, qualidade e confiança. Cada parceria é uma oportunidade de unir forças,
+            compartilhar experiências e criar soluções que fazem a diferença. Conheça quem caminha ao nosso lado nesta
+            jornada de sucesso.</p>
+        </div>
+      </div>
+      <div class="logoParceria">
+        <img src="img/parceiross.png" class="logoParceriaPrisma">
+      </div>
+    </div>
+
+  </section>
+
+
+  <section class="secao2">
+    <div class="tituloSecao2">
+      <p class="titulo">Informações de nossos parceiros</p>
+    </div>
+    <div class="alinhamentoImagensSecao2">
+
+      <!-- CARD 1 -->
+      <div class="card-parceiro">
+        <div class="card-content">
+
+          <div class="card-imagem">
+            <img src="img/coralus.jpeg" class="parceirosImagem">
+          </div>
+
+          <div class="card-textos">
+            <div class="texto-titulo">
+              <h3>Corallus</h3>
+            </div>
+
+            <div class="texto-descricao">
+              <p>Parceira especializada em soluções tecnológicas e infraestrutura digital.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="card-parceiro">
+        <div class="card-content">
+
+          <div class="card-imagem">
+            <img src="img/nexus.jpeg" class="parceirosImagem">
+          </div>
+
+          <div class="card-textos">
+            <div class="texto-titulo">
+              <h3>Nexus</h3>
+            </div>
+
+            <div class="texto-descricao">
+              <p>Parceira especializada em soluções tecnológicas e infraestrutura digital.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="card-parceiro">
+        <div class="card-content">
+
+          <div class="card-imagem">
+            <img src="img/Orbyte.jpeg" class="parceirosImagem">
+          </div>
+
+          <div class="card-textos">
+            <div class="texto-titulo">
+              <h3>Orbyte</h3>
+            </div>
+
+            <div class="texto-descricao">
+              <p>Parceira especializada em soluções tecnológicas e infraestrutura digital.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+
+
+    <footer class="footer">
+      <div class="conteudoRodape">
+        <div class="rodapeEsquerdo">
+     
+          <h3> <img src="img/logoPiramide2.png" alt=""> Prisma </h3>
+          <p>Desenvolvemos softwares e aplicativos para empresas e pessoas.</p>
+        </div>
+        <div class="rodapeContato">
+          <h4>Contato</h4>
+          <p>Email: contato@prisma.com</p>
+          <p>WhatsApp: (00) 90000-0000</p>
+        </div>
+      </div>
+
+      <div class="botaoRodape">
+        <p>© 2025 Prisma – Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+
+  <script>
+    document.querySelectorAll(".card-parceiro").forEach(card => {
+      card.addEventListener("click", () => {
+        // fecha outros cards
+        document.querySelectorAll(".card-parceiro").forEach(c => {
+          if (c !== card) c.classList.remove("expanded");
+        });
+        // abre o clicado
+        card.classList.toggle("expanded");
+      });
+    });
+  </script>
+</body>
+
+</html>
