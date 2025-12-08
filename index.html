@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prisma - Empresa de Softwares</title>
+  <link rel="stylesheet" href="css/style.css" />
+
+  <link rel="shortcut icon" href="./img/logoSemFundo.png" type="image/x-icon">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+ 
+  <header class="navbar">
+    <div class="logo">
+      <img src="img/logoSemFundo.png" alt="Prisma Logo">
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html"> Home</a></li>
+        <li><a href="quemSomos.html"> Quem Somos</a></li>
+        <li><a href="nossosProjetos.html">Nossos Projetos</a></li>
+        <li><a href="parceiros.html">Parceiros</a></li>
+         <li><a href="faleConosco.html">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section class="corpoSite">
+   
+        <div class="conteudo">
+
+           
+          <div class="conteudo2">
+            <h2>Transformamos negócios por meio de soluções tecnológicas sob medida.</h2>
+            <p> Desenvolvemos softwares, sistemas e aplicativos personalizados que aumentam a eficiência operacional e impulsionam resultados reais para empresas.</p>
+            
+            <a href="quemSomos.html">
+              <button class="primeiroBotao">Saiba Mais</button>
+            </a>
+
+            
+          </div>
+          <div class="hero-img">
+            <img src="img/logoPiramide2.png" alt="">
+          </div>
+         
+          </div>
+      
+  </section>
+
+     
+
+  <section class="corpoSite2">
+
+  <h2 class="servicos"> Nossos Serviços são divididos em 4 unidades para proporcionar soluções completas para seu negócio.</h2>
+
+ <div class="lista-servicos">
+        <div class="item">
+
+              <img src="img/appSem.png" alt="">
+
+            <h2>Aplicativos</h2>
+            <p>Aplicativos personalizados com o objetivo de facilitar rotinas, otimizar tarefas e gerar resultados reais para pessoas e empresas.
+              </p>
+            
+              <a href="nossosProjetos.html">
+                <button class="botao">Conheça nossas soluções</button>
+              </a>
+          </div>
+
+
+          <div class="item">
+
+            <img src="img/siteSem.png" alt="">
+
+            <h2>Sites</h2>
+            <p>Sites profissionais com design moderno, navegação clara e foco que fortalecem transmitem confiança para sua marca.
+                </p> 
+            
+            <a href="nossosProjetos.html">
+              <button class="botao">Conheça nossas soluções</button>
+            </a>
+          </div>
+
+          <div class="item">
+
+            <img src="img/sistSem.png" alt="">
+
+            <h2>Sistemas</h2>
+            <p>Sistemas  que agilizam processos, reduzem erros e aumentam a produtividade da sua empresa.</p>
+            
+            <a href="nossosProjetos.html">
+              <button class="botao">Conheça nossas soluções</button>
+            </a>
+          </div>
+
+          
+    </div>
+      </section>
+
+      
+
+
+
+ 
+
+ 
+
+
+    <footer class="footer">
+      <div class="conteudoRodape">
+        <div class="rodapeEsquerdo">
+     
+          <h3> <img src="img/logoPiramide2.png" alt=""> Prisma </h3>
+          <p>Desenvolvemos softwares e aplicativos para empresas e pessoas.</p>
+        </div>
+        <div class="rodapeContato">
+          <h4>Contato</h4>
+          <p>Email: contato@prisma.com</p>
+          <p>WhatsApp: (00) 90000-0000</p>
+        </div>
+      </div>
+
+      <div class="botaoRodape">
+        <p>© 2025 Prisma – Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+
+
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  }, { threshold: 0.2 }); 
+
+  document.querySelectorAll('.conteudo').forEach((el) => observer.observe(el));
+  document.querySelectorAll('.servicos').forEach((el) => observer.observe(el));
+  document.querySelectorAll('.item').forEach((el) => observer.observe(el));
+</script>
+
+
+</body>
+</html>
